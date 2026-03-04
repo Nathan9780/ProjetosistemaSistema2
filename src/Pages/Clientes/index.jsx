@@ -56,7 +56,10 @@ export function Clientes() {
               <h2 className="text-xl font-bold text-gray-800">
                 {cliente.nomeFazenda}
               </h2>
-              <p className="text-gray-500 text-sm">{cliente.proprietario}</p>
+              <p className="text-gray-500 text-sm">Proprietário: {cliente.proprietario}</p>
+              <p className="text-gray-500 text-sm">Cidade: {cliente.cidade}</p>
+              <p className="text-gray-500 text-sm">Email: {cliente.email}</p>
+              <p className="text-gray-500 text-sm">WhatsApp: {cliente.whatsapp}</p>
             </div>
 
             <button
