@@ -1,6 +1,8 @@
 import { useEffect, useState } from "react";
 import { api } from "../../Services/api";
 import { toast } from "sonner";
+import Swal from "sweetalert2";
+import "sweetalert2/themes/bulma.css";
 import { FormCliente } from "./FormCliente"; // Importação do novo formulário
 
 export function Clientes() {
@@ -29,10 +31,22 @@ export function Clientes() {
     if (window.confirm(`Excluir a fazenda ${nomeFazenda} do sistema?`)) {
       try {
         await api.delete(`/clientes/${id}`);
-        toast.success("Cliente removido com sucesso!");
+        Swal.fire({
+          position: "center",
+          icon: "success",
+          title: "Fazenda excluída com sucesso!",
+          theme: "bulma-light",
+          showConfirmButton: false,
+          timer: 1500,
+        });
         carregarDados();
       } catch (error) {
-        toast.error("Erro ao excluir cliente.");
+        Swal.fire({
+          icon: "error",
+          title: "Oops...",
+          text: "Erro ao excluir a fazenda!",
+          theme: "light",
+        });
       }
     }
   }
@@ -56,10 +70,14 @@ export function Clientes() {
               <h2 className="text-xl font-bold text-gray-800">
                 {cliente.nomeFazenda}
               </h2>
-              <p className="text-gray-500 text-sm">Proprietário: {cliente.proprietario}</p>
+              <p className="text-gray-500 text-sm">
+                Proprietário: {cliente.proprietario}
+              </p>
               <p className="text-gray-500 text-sm">Cidade: {cliente.cidade}</p>
               <p className="text-gray-500 text-sm">Email: {cliente.email}</p>
-              <p className="text-gray-500 text-sm">WhatsApp: {cliente.whatsapp}</p>
+              <p className="text-gray-500 text-sm">
+                WhatsApp: {cliente.whatsapp}
+              </p>
             </div>
 
             <button

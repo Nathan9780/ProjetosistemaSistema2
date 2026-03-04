@@ -5,6 +5,7 @@
       "proprietario": "João da Silva",
       "nomeFazenda": "Fazenda Boa Vista",
       "cidade": "Muriaé",
+      "estado": "MG",
       "email": "fazendinhabv@gmail.com",
       "whatsapp": "(32) 99999-9999"
     },
@@ -13,6 +14,7 @@
       "proprietario": "Maria Oliveira",
       "nomeFazenda": "Sítio do Cedro",
       "cidade": "Miraí",
+      "estado": "MG",
       "email": "sitiodocedro@gmail.com",
       "whatsapp": "(32) 98888-8888"
     },
@@ -21,6 +23,7 @@
       "proprietario": "Carlos Pereira",
       "nomeFazenda": "fazenda teste",
       "cidade": "Muriaé",
+      "estado": "MG",
       "email": "fazendateste@gmail.com",
       "whatsapp": "(32) 97777-7777"
     },
@@ -29,6 +32,7 @@
       "proprietario": "Pedro Santos",
       "nomeFazenda": "sdfsdf",
       "cidade": "sfsdfsdfsdf",
+      "estado": "SP",
       "email": "sfdsdsfsdfs@gmail.com",
       "whatsapp": "(32) 96666-6666"
     },
@@ -37,6 +41,7 @@
       "proprietario": "Ana Costa",
       "nomeFazenda": "sdfdsfdsf",
       "cidade": "sdfsdfsdfsd",
+      "estado": "RJ",
       "email": "sdfdsfdsf@gmail.com",
       "whatsapp": "(32) 95555-5555"
     },
@@ -45,6 +50,7 @@
       "proprietario": "Reinaldo",
       "nomeFazenda": "reinaldo",
       "cidade": "teste",
+      "estado": "MG",
       "email": "reinaldo@gmail.com",
       "whatsapp": "(32) 94444-4444"
     },
@@ -53,6 +59,7 @@
       "proprietario": "xxxxxxxxxx",
       "nomeFazenda": "xxxxxxxxxx",
       "cidade": "xxxxxxxxxxxxx",
+      "estado": "yyyyyyyyy",
       "email": "xxxxxxxxxx@gmail.com",
       "whatsapp": "(32) 93333-3333"
     },
@@ -61,40 +68,17 @@
       "proprietario": "Diegão",
       "nomeFazenda": "Diegão",
       "cidade": "Muriaé",
+      "estado": "MG",
       "email": "diegao@gmail.com",
       "whatsapp": "(32) 92222-2222"
     },
     {
-      "id": "0cf1",
-      "proprietario": "jose",
-      "nomeFazenda": "fazenda",
-      "cidade": "Muriaé",
-      "email": "jose3214@gmail.com",
-      "whatsapp": "(32) 9999 8382"
-    },
-    {
-      "id": "1a91",
-      "nomeFazenda": "sdagsfbgç",
-      "proprietario": "~skdhogkmh",
-      "cidade": "ah~ln~~naf",
-      "email": "jose3214@gmail.com",
-      "whatsapp": "(32) 9999 8382"
-    },
-    {
-      "id": "b4d0",
-      "nomeFazenda": "artgyhte",
-      "proprietario": "zdhdgzh",
-      "cidade": "ah~ln~~naf",
-      "email": "jose3214@gmail.com",
-      "whatsapp": "(32) 9999 8382"
-    },
-    {
-      "id": "3553",
-      "nomeFazenda": "xzdhgdhxf",
-      "proprietario": "xhxzhxdfhfxd",
-      "cidade": "xhgxhfxdxfg",
-      "email": "xdhxdfhfg@gmail.com",
-      "whatsapp": "xhxhxxhg"
+      "id": "d3b0",
+      "nomeFazenda": "NATHAN SILVA RAMOS",
+      "proprietario": "sssss",
+      "cidade": "sssss",
+      "email": "0001151944@senaimgaluno.com.br",
+      "whatsapp": "sssss"
     }
   ],
   "produtos": [
@@ -103,12 +87,6 @@
       "nome": "Fertilizante NPK 10-10-10",
       "preco": 150,
       "estoque": 50
-    },
-    {
-      "id": "2",
-      "nome": "Semente de Milho (Saco 20kg)",
-      "preco": 420,
-      "estoque": 15
     }
   ],
   "vendas": [
